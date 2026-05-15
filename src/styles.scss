@@ -1,0 +1,41 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+:root {
+  --tq-main:    #0DC9BE;
+  --tq-dark:    #0A9A92;
+  --tq-deep:    #076B65;
+  --tq-medium:  #0BB5AC;
+  --tq-light:   #2BD6CF;
+  --tq-text:    #B8ECEB;
+  --tq-muted:   #5EB5B0;
+  --tq-bg:      #091A1A;
+  --tq-surface: #0D2828;
+  --tq-pale:    #1A3C3C;
+  --tq-faint:   #112E2E;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body {
+  height: 100%;
+  font-family: 'Space Grotesk', sans-serif;
+  background: var(--tq-bg);
+  background-image:
+    radial-gradient(ellipse at 10% 0%, rgba(13,201,190,0.10) 0%, transparent 55%),
+    radial-gradient(ellipse at 90% 100%, rgba(7,107,101,0.15) 0%, transparent 50%);
+  min-height: 100vh;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+button { font-family: 'Space Grotesk', sans-serif; cursor: pointer; }
+
+app-root {
+  display: block;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: var(--tq-faint); }
+::-webkit-scrollbar-thumb { background: var(--tq-light); border-radius: 4px; }
